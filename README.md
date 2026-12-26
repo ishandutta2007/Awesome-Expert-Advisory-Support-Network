@@ -1,46 +1,46 @@
-# Awesome-Expert-Advisory-Support-Network
+<p align="center">
+  <img src="assets/banner.svg" alt="Awesome Expert Advisory &amp; Support Network Banner" width="100%" />
+</p>
 
-## Top Expert Advisory & Support Network Ecosystem
+<p align="center">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a><a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Expert-Advisory-Support-Network/pulls"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square" alt="PRs Welcome" /></a>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
 
+# 🌐 Awesome Expert Advisory & Support Network
 
+**Curated Directory of Expert Advisory Networks, 1:1 Video Mentorship Platforms, Live Consultation Marketplaces & Open-Source Scheduling/WebRTC Stacks**
 
-**Curated List of SaaS/Commercial Products & Open-Source GitHub Projects**  
-
-*Focused on On-Demand Expert Marketplaces & Consulting Networks, 1:1 Video Mentorship & Booking Engines, Live Expert Support & Co-Browsing, Expert Directories & Search, Compliance & NDA Workflows & Billing/Payouts*  
+*Focused on On-Demand Expert Marketplaces & Consulting Networks, 1:1 Video Mentorship & Booking Engines, Live Expert Support & Co-Browsing, Expert Directories & Semantic Search, Compliance & NDA Workflows, and Metered Billing/Payouts.*
 
 **Last updated: December 2026**
 
+This repository tracks notable **SaaS/commercial platforms** and **open-source GitHub projects** for **Expert Advisory & Support Networks**. These platforms, booking engines, and live consultation suites connect enterprises and individuals with vetted domain specialists, tax/legal advisors, and industry executives—handling expert discovery and semantic skill matching, calendar scheduling, encrypted WebRTC 1:1 consultations, compliance/NDA sign-offs, time-based billing, and session transcripts.
 
+Contributions welcome! Open a PR to add or update entries. Keep descriptions factual and link to official sites.
 
-This repository tracks notable **SaaS/commercial platforms** and **open-source projects** for **Expert Advisory & Support Networks**. These platforms, booking engines, and live consultation suites connect enterprises and individuals with vetted domain specialists, tax/legal advisors, and industry executives—handling expert discovery and semantic skill matching, calendar scheduling, encrypted WebRTC 1:1 consultations, compliance/NDA sign-offs, time-based billing, and session transcripts.
+---
 
+## 📑 Table of Contents
 
+- [📊 Sector Overview & Market Dynamics](#-sector-overview--market-dynamics)
+- [💼 SaaS/Hosted Platforms](#-saashosted-platforms)
+- [🛠️ Open-Source GitHub Projects](#️-open-source-github-projects)
+- [⭐ Star History](#-star-history)
+- [🤝 How to Contribute](#-how-to-contribute)
+- [⚖️ Disclaimer](#️-disclaimer)
 
-**Examples** include Intuit Expert Help Network (TurboTax Live / QuickBooks Live), GLG (Gerson Lehrman Group), AlphaSights, Third Bridge, Guidepoint, Clarity.fm, Intro.co, GrowthMentor, Maven, and Upwork Enterprise (the category leaders). 
+---
 
+## 📊 Sector Overview & Market Dynamics
 
+- **Estimated Market Size:** The global expert network and on-demand advisory market is estimated at **$3.0B–$4.8B** (2025–2026), growing at an **8%–12% CAGR** driven by private equity due diligence, strategy consulting, and enterprise knowledge workflows.
+- **Market Structure:** The sector has a **dual structure—concentrated at the top, but highly fragmented underneath**. The top 5 global networks (GLG, AlphaSights, Third Bridge, Guidepoint, and AlphaSense-Tegus) capture over **55%** of institutional revenue, while **150+ boutique, regional, and vertical-specific networks** and 1:1 mentorship marketplaces compete below them.
 
-**Open-source emphasis**: This section is heavily expanded with every major active project for self-hosting, 1:1 consultation & expert scheduling engines (Cal.com, Easy!Appointments, Rallly), marketplace & peer-to-peer booking platforms (Sharetribe Web Template, Cocorico, Medusa), encrypted WebRTC video & live support rooms (Jitsi Meet, LiveKit, BigBlueButton, Chatwoot), and expert directory/compliance/payout stacks (Meilisearch, Documenso, Hyperswitch, Discourse) — ideal for marketplace founders, enterprise knowledge/procurement teams, community builders, and full-stack developers.
+---
 
-
-
-Contributions welcome! Open a PR to add/update entries. Keep descriptions factual and link to official sites.
-
-
-
-## Table of Contents
-
-- [SaaS/Hosted Platforms](#saashosted-platforms)
-
-- [Open-Source GitHub Projects](#open-source-github-projects)
-
-- [How to Contribute](#how-to-contribute)
-
-- [Disclaimer](#disclaimer)
-
-
-
-## SaaS/Hosted Platforms
+## 💼 SaaS/Hosted Platforms
 
 | Platform | Description | Starting Price | Free Tier / Trial Limits | Company Size (Revenue / Valuation) |
 | :--- | :--- | :--- | :--- | :--- |
@@ -55,120 +55,116 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 | **[GrowthMentor](https://growthmentor.com)** | Vetted startup and marketing mentorship platform offering unlimited and pay-per-session 1:1 video calls with experienced growth practitioners and operators. | $99/mo (or $891/yr, ~$74.25/mo) | No free trial; 14-day full money-back guarantee from initial charge | ~$1M–$10M est. annual revenue (private, bootstrapped) |
 | **[Clarity.fm](https://clarity.fm)** | On-demand business advice marketplace enabling founders and operators to browse verified mentors, book 1:1 phone/video calls, and pay transparently by the minute. | From $1/min ($60/hr) per call (expert-set; 15% platform fee) | Free forever to browse & request calls; no free trial (satisfaction guarantee refund on unsatisfactory calls) | Acquired by Startups.com (private portfolio; 15% take rate on GMV) |
 
+---
 
+## 🛠️ Open-Source GitHub Projects
 
-## Open-Source GitHub Projects
+*Sorted by GitHub stars (descending).*
 
+- **[n8n (`n8n-io/n8n`)](https://github.com/n8n-io/n8n)** [![GitHub Repo stars](https://img.shields.io/github/stars/n8n-io/n8n?style=social&color=white)](https://github.com/n8n-io/n8n/stargazers)  
+  Self-hostable workflow automation engine connecting booking webhooks (`Cal.com`) to NDA e-signatures (`Documenso`), compliance conflict checks, calendar invites, `Faster-Whisper` transcription, and invoice generation.
 
-
-- **[Cal.com (`calcom/cal.com`)](https://github.com)**  
-
-  Flagship open-source scheduling infrastructure (Calendly/Clarity.fm/Intro booking core) supporting multi-expert routing forms, Stripe paid bookings, round-robin availability, custom branding, and WebRTC video links.
-
-
-
-- **[Cocorico (`Cocolabs-SAS/cocorico`)](https://github.com)**  
-
-  Purpose-built open-source service and time-booking marketplace platform built on Symfony PHP featuring expert profiles, availability calendars, hourly/daily pricing, escrow payments, and verified reviews.
-
-
-
-- **[Medusa (`medusajs/medusa`)](https://github.com)**  
-
-  Modern, composable open-source commerce and marketplace engine written in TypeScript—ideal for building custom multi-vendor expert advisory portals, paid consultation packages, and split payouts.
-
-
-
-- **[LiveKit (`livekit/livekit`)](https://github.com)**  
-
-  High-performance open-source WebRTC SFU server written in Go powering low-latency 1:1 HD video consultations, screen sharing, call recording, and real-time AI transcription/translation agents.
-
-
-
-- **[Jitsi Meet (`jitsi/jitsi-meet`)](https://github.com)**  
-
-  Battle-tested open-source WebRTC video conferencing suite integrating natively with Cal.com to spin up unique, encrypted, zero-install browser consultation rooms for every booked expert session.
-
-
-
-- **[BigBlueButton (`bigbluebutton/bigbluebutton`)](https://github.com)**  
-
-  Comprehensive open-source live cohort workshop and advisory classroom platform (Maven alternative) uniting multi-user whiteboards, slide annotations, breakout rooms, and synchronized session recordings.
-
-
-
-- **[Chatwoot (`chatwoot/chatwoot`)](https://github.com)**  
-
-  Leading open-source omnichannel live support and expert concierge platform uniting in-app live chat widgets, email, WhatsApp, and routing rules to triage client requests to specialized advisors.
-
-
-
-- **[Discourse (`discourse/discourse`)](https://github.com)**  
-
-  Premier open-source community and Q&A network platform featuring verified-answer badges, trust levels, private expert categories, and searchable knowledge archives.
-
-
-
-- **[Meilisearch (`meilisearch/meilisearch`) & Qdrant (`qdrant/qdrant`)](https://github.com)**  
-
-  High-speed open-source lexical and semantic vector search engines powering instant expert discovery—matching complex client research briefs to advisor bios, past publications, and niche skills.
-
-
-
-- **[Documenso (`documenso/documenso`) & DocuSeal (`docusealco/docuseal`)](https://github.com)**  
-
-  Self-hostable open-source electronic signature platforms automating mandatory pre-consultation Non-Disclosure Agreements (NDAs), conflict-of-interest attestations, and consulting contracts.
-
-
-
-- **[Easy!Appointments (`alextselegidis/easyappointments`)](https://github.com)**  
-
-  Lightweight, self-hosted open-source appointment scheduling web application written in PHP/MySQL managing multiple advisors, service categories, Google Calendar sync, and email notifications.
-
-
-
-- **[Faster-Whisper (`SYSTRAN/faster-whisper`) & WhisperX (`m-bain/whisperX`)](https://github.com)**  
-
-  State-of-the-art open-source speech-to-text and speaker-diarization pipelines automatically generating searchable, speaker-attributed transcripts of recorded expert interviews (Third Bridge style).
-
-
-
-- **[Hyperswitch (`juspay/hyperswitch`) & Kill Bill (`killbill/killbill`)](https://github.com)**  
-
-  Modular open-source payment orchestration and metered billing engines handling per-minute/hourly consultation billing, multi-currency client checkout, and global advisor payouts.
-
-
-
-- **[NocoDB (`nocodb/nocodb`) & Directus (`directus/directus`)](https://github.com)**  
-
-  Open-source composable database and back-office studio platforms used by network operations teams to manage expert vetting pipelines, compliance conflict checks, and client project briefs.
-
-
-
-- **[Twenty (`twentyhq/twenty`) & EspoCRM (`espocrm/espocrm`)](https://github.com)**  
-
-  Modern open-source CRM platforms tracking enterprise client accounts, research project requests, advisor engagement history, and account manager pipelines.
-
-
-
-- **[Nextcloud Hub (`nextcloud/server`)](https://github.com)**  
-
-  Self-hosted secure collaboration suite providing encrypted data rooms where clients and advisors can share confidential financial models, tax documents, and review decks safely.
-
-
-
-- **[Formbricks (`formbricks/formbricks`) & LimeSurvey (`LimeSurvey/LimeSurvey`)](https://github.com)**  
-
-  Open-source survey and screening platforms enabling teams to run structured expert screening questionnaires, quantitative B2B market surveys, and post-call quality ratings.
-
-
-
-- **[RustDesk (`rustdesk/rustdesk`)](https://github.com)**  
-
+- **[RustDesk (`rustdesk/rustdesk`)](https://github.com/rustdesk/rustdesk)** [![GitHub Repo stars](https://img.shields.io/github/stars/rustdesk/rustdesk?style=social&color=white)](https://github.com/rustdesk/rustdesk/stargazers)  
   High-performance open-source remote desktop and screen-control tool enabling Intuit-Live-style guided software/accounting troubleshooting with end-to-end encryption.
 
+- **[NocoDB (`nocodb/nocodb`)](https://github.com/nocodb/nocodb)** [![GitHub Repo stars](https://img.shields.io/github/stars/nocodb/nocodb?style=social&color=white)](https://github.com/nocodb/nocodb/stargazers)  
+  Open-source composable database and back-office studio platform used by network operations teams to manage expert vetting pipelines, compliance conflict checks, and client project briefs.
 
+- **[Twenty (`twentyhq/twenty`)](https://github.com/twentyhq/twenty)** [![GitHub Repo stars](https://img.shields.io/github/stars/twentyhq/twenty?style=social&color=white)](https://github.com/twentyhq/twenty/stargazers)  
+  Modern open-source CRM platform tracking enterprise client accounts, research project requests, advisor engagement history, and account manager pipelines.
 
-- **[n8n (`n8n-io/n8n`)](https://github.com)**  
+- **[Meilisearch (`meilisearch/meilisearch`)](https://github.com/meilisearch/meilisearch)** [![GitHub Repo stars](https://img.shields.io/github/stars/meilisearch/meilisearch?style=social&color=white)](https://github.com/meilisearch/meilisearch/stargazers)  
+  High-speed open-source lexical search engine powering instant expert discovery—matching complex client research briefs to advisor bios, past publications, and niche skills.
 
-  Self-hostable workflow automation engine connecting booking webhooks (`Cal.com`) to NDA e-signatures (`Documenso`), compliance conflict checks, calendar invites, `Faster-Whisper` transcription, and invoice generation.
+- **[Cal.com (`calcom/cal.com`)](https://github.com/calcom/cal.com)** [![GitHub Repo stars](https://img.shields.io/github/stars/calcom/cal.com?style=social&color=white)](https://github.com/calcom/cal.com/stargazers)  
+  Flagship open-source scheduling infrastructure (Calendly/Clarity.fm/Intro booking core) supporting multi-expert routing forms, Stripe paid bookings, round-robin availability, custom branding, and WebRTC video links.
+
+- **[Discourse (`discourse/discourse`)](https://github.com/discourse/discourse)** [![GitHub Repo stars](https://img.shields.io/github/stars/discourse/discourse?style=social&color=white)](https://github.com/discourse/discourse/stargazers)  
+  Premier open-source community and Q&A network platform featuring verified-answer badges, trust levels, private expert categories, and searchable knowledge archives.
+
+- **[Hyperswitch (`juspay/hyperswitch`)](https://github.com/juspay/hyperswitch)** [![GitHub Repo stars](https://img.shields.io/github/stars/juspay/hyperswitch?style=social&color=white)](https://github.com/juspay/hyperswitch/stargazers)  
+  Modular open-source payment orchestration engine handling per-minute/hourly consultation billing, multi-currency client checkout, and global advisor payouts.
+
+- **[Chatwoot (`chatwoot/chatwoot`)](https://github.com/chatwoot/chatwoot)** [![GitHub Repo stars](https://img.shields.io/github/stars/chatwoot/chatwoot?style=social&color=white)](https://github.com/chatwoot/chatwoot/stargazers)  
+  Leading open-source omnichannel live support and expert concierge platform uniting in-app live chat widgets, email, WhatsApp, and routing rules to triage client requests to specialized advisors.
+
+- **[Outline (`outline/outline`)](https://github.com/outline/outline)** [![GitHub Repo stars](https://img.shields.io/github/stars/outline/outline?style=social&color=white)](https://github.com/outline/outline/stargazers)  
+  Fast, collaborative open-source knowledge base and wiki for organizing vetted expert playbooks, interview transcripts, and internal advisory research libraries.
+
+- **[Mattermost (`mattermost/mattermost`)](https://github.com/mattermost/mattermost)** [![GitHub Repo stars](https://img.shields.io/github/stars/mattermost/mattermost?style=social&color=white)](https://github.com/mattermost/mattermost/stargazers)  
+  Self-hosted, compliance-ready team collaboration and secure messaging platform for private executive advisory channels and enterprise support desks.
+
+- **[Directus (`directus/directus`)](https://github.com/directus/directus)** [![GitHub Repo stars](https://img.shields.io/github/stars/directus/directus?style=social&color=white)](https://github.com/directus/directus/stargazers)  
+  Open-source headless data platform and back-office studio for managing expert directories, compliance workflows, and client research briefs.
+
+- **[Nextcloud Hub (`nextcloud/server`)](https://github.com/nextcloud/server)** [![GitHub Repo stars](https://img.shields.io/github/stars/nextcloud/server?style=social&color=white)](https://github.com/nextcloud/server/stargazers)  
+  Self-hosted secure collaboration suite providing encrypted data rooms where clients and advisors can share confidential financial models, tax documents, and review decks safely.
+
+- **[Medusa (`medusajs/medusa`)](https://github.com/medusajs/medusa)** [![GitHub Repo stars](https://img.shields.io/github/stars/medusajs/medusa?style=social&color=white)](https://github.com/medusajs/medusa/stargazers)  
+  Modern, composable open-source commerce and marketplace engine written in TypeScript—ideal for building custom multi-vendor expert advisory portals, paid consultation packages, and split payouts.
+
+- **[Qdrant (`qdrant/qdrant`)](https://github.com/qdrant/qdrant)** [![GitHub Repo stars](https://img.shields.io/github/stars/qdrant/qdrant?style=social&color=white)](https://github.com/qdrant/qdrant/stargazers)  
+  High-performance open-source vector database powering semantic expert matching—connecting complex client research briefs to advisor bios, publications, and niche skills.
+
+- **[Jitsi Meet (`jitsi/jitsi-meet`)](https://github.com/jitsi/jitsi-meet)** [![GitHub Repo stars](https://img.shields.io/github/stars/jitsi/jitsi-meet?style=social&color=white)](https://github.com/jitsi/jitsi-meet/stargazers)  
+  Battle-tested open-source WebRTC video conferencing suite integrating natively with Cal.com to spin up unique, encrypted, zero-install browser consultation rooms for every booked expert session.
+
+- **[Faster-Whisper (`SYSTRAN/faster-whisper`)](https://github.com/SYSTRAN/faster-whisper)** [![GitHub Repo stars](https://img.shields.io/github/stars/SYSTRAN/faster-whisper?style=social&color=white)](https://github.com/SYSTRAN/faster-whisper/stargazers)  
+  State-of-the-art open-source speech-to-text pipeline automatically generating searchable transcripts of recorded expert interviews (Third Bridge style).
+
+- **[WhisperX (`m-bain/whisperX`)](https://github.com/m-bain/whisperX)** [![GitHub Repo stars](https://img.shields.io/github/stars/m-bain/whisperX?style=social&color=white)](https://github.com/m-bain/whisperX/stargazers)  
+  Open-source speech recognition with word-level timestamps and speaker diarization for accurate, speaker-attributed expert consultation transcripts.
+
+- **[LiveKit (`livekit/livekit`)](https://github.com/livekit/livekit)** [![GitHub Repo stars](https://img.shields.io/github/stars/livekit/livekit?style=social&color=white)](https://github.com/livekit/livekit/stargazers)  
+  High-performance open-source WebRTC SFU server written in Go powering low-latency 1:1 HD video consultations, screen sharing, call recording, and real-time AI transcription/translation agents.
+
+- **[DocuSeal (`docusealco/docuseal`)](https://github.com/docusealco/docuseal)** [![GitHub Repo stars](https://img.shields.io/github/stars/docusealco/docuseal?style=social&color=white)](https://github.com/docusealco/docuseal/stargazers)  
+  Self-hostable open-source document signing platform for automating pre-consultation NDAs, conflict-of-interest attestations, and consulting agreements.
+
+- **[Documenso (`documenso/documenso`)](https://github.com/documenso/documenso)** [![GitHub Repo stars](https://img.shields.io/github/stars/documenso/documenso?style=social&color=white)](https://github.com/documenso/documenso/stargazers)  
+  Open-source electronic signature platform automating mandatory pre-consultation Non-Disclosure Agreements (NDAs) and consulting contracts.
+
+- **[Formbricks (`formbricks/formbricks`)](https://github.com/formbricks/formbricks)** [![GitHub Repo stars](https://img.shields.io/github/stars/formbricks/formbricks?style=social&color=white)](https://github.com/formbricks/formbricks/stargazers)  
+  Open-source survey and screening platform enabling teams to run structured expert screening questionnaires, quantitative B2B market surveys, and post-call quality ratings.
+
+- **[BigBlueButton (`bigbluebutton/bigbluebutton`)](https://github.com/bigbluebutton/bigbluebutton)** [![GitHub Repo stars](https://img.shields.io/github/stars/bigbluebutton/bigbluebutton?style=social&color=white)](https://github.com/bigbluebutton/bigbluebutton/stargazers)  
+  Comprehensive open-source live cohort workshop and advisory classroom platform (Maven alternative) uniting multi-user whiteboards, slide annotations, breakout rooms, and synchronized session recordings.
+
+- **[Kill Bill (`killbill/killbill`)](https://github.com/killbill/killbill)** [![GitHub Repo stars](https://img.shields.io/github/stars/killbill/killbill?style=social&color=white)](https://github.com/killbill/killbill/stargazers)  
+  Open-source subscription and metered billing engine handling per-minute/hourly consultation billing, multi-currency invoicing, and global advisor payouts.
+
+- **[Rallly (`lukevella/rallly`)](https://github.com/lukevella/rallly)** [![GitHub Repo stars](https://img.shields.io/github/stars/lukevella/rallly?style=social&color=white)](https://github.com/lukevella/rallly/stargazers)  
+  Open-source group scheduling and meeting poll tool for coordinating multi-participant expert roundtables and executive advisory panels.
+
+- **[Easy!Appointments (`alextselegidis/easyappointments`)](https://github.com/alextselegidis/easyappointments)** [![GitHub Repo stars](https://img.shields.io/github/stars/alextselegidis/easyappointments?style=social&color=white)](https://github.com/alextselegidis/easyappointments/stargazers)  
+  Lightweight, self-hosted open-source appointment scheduling web application written in PHP/MySQL managing multiple advisors, service categories, Google Calendar sync, and email notifications.
+
+- **[LimeSurvey (`LimeSurvey/LimeSurvey`)](https://github.com/LimeSurvey/LimeSurvey)** [![GitHub Repo stars](https://img.shields.io/github/stars/LimeSurvey/LimeSurvey?style=social&color=white)](https://github.com/LimeSurvey/LimeSurvey/stargazers)  
+  Open-source enterprise survey platform for structured expert screening, quantitative B2B market research, and compliance questionnaires.
+
+- **[EspoCRM (`espocrm/espocrm`)](https://github.com/espocrm/espocrm)** [![GitHub Repo stars](https://img.shields.io/github/stars/espocrm/espocrm?style=social&color=white)](https://github.com/espocrm/espocrm/stargazers)  
+  Open-source CRM platform for tracking enterprise client accounts, research project requests, and advisor engagement pipelines.
+
+- **[Cocorico (`Cocolabs-SAS/cocorico`)](https://github.com/Cocolabs-SAS/cocorico)** [![GitHub Repo stars](https://img.shields.io/github/stars/Cocolabs-SAS/cocorico?style=social&color=white)](https://github.com/Cocolabs-SAS/cocorico/stargazers)  
+  Purpose-built open-source service and time-booking marketplace platform built on Symfony PHP featuring expert profiles, availability calendars, hourly/daily pricing, escrow payments, and verified reviews.
+
+---
+
+## ⭐ Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Expert-Advisory-Support-Network&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Expert-Advisory-Support-Network&type=date&legend=top-left)
+
+---
+
+## 🤝 How to Contribute
+
+1. Fork this repository.
+2. Add or update an entry in the appropriate section (alphabetical or sorted by company size / GitHub stars).
+3. Keep descriptions factual, concise, and include official links.
+4. Open a Pull Request!
+
+---
+
+## ⚖️ Disclaimer
+
+This list is curated for informational and research purposes only. Pricing, free tier limits, revenue/valuation estimates, and GitHub star counts are subject to change over time.
