@@ -165,6 +165,17 @@ Contributions welcome! Open a PR to add or update entries. Keep descriptions fac
 
 ---
 
+## 💖 Support
+
+Thank you for exploring **Awesome Expert Advisory & Support Network**! If you found this curated list helpful:
+
+- ⭐ **Star** this repository to help others discover it
+- 🍴 **Fork** it to customize or contribute new tools
+- 📢 **Share** it with your team, founders, and community
+- ☕ **[Buy me a coffee / Sponsor on GitHub](https://github.com/sponsors/ishandutta2007)** to support ongoing curation and open-source maintenance
+
+---
+
 ## ⚖️ Disclaimer
 
 This list is curated for informational and research purposes only. Pricing, free tier limits, revenue/valuation estimates, and GitHub star counts are subject to change over time.
