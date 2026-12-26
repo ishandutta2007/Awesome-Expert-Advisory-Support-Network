@@ -178,4 +178,4 @@ Thank you for exploring **Awesome Expert Advisory & Support Network**! If you fo
 
 ## ⚖️ Disclaimer
 
-This list is curated for informational and research purposes only. Pricing, free tier limits, revenue/valuation estimates, and GitHub Stars_Counts are subject to change over time.
+This list is curated for informational and research purposes only. Pricing, free tier limits, revenue/valuation estimates, and GitHub_Stars_Counts are subject to change over time.
