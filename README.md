@@ -59,7 +59,7 @@ Contributions welcome! Open a PR to add or update entries. Keep descriptions fac
 
 ## 🛠️ Open-Source GitHub Projects
 
-*Sorted by GitHub stars (descending).*
+*Sorted by GitHub_Stars (descending).*
 
 - **[n8n (`n8n-io/n8n`)](https://github.com/n8n-io/n8n)** [![GitHub Repo stars](https://img.shields.io/github/stars/n8n-io/n8n?style=social&color=white)](https://github.com/n8n-io/n8n/stargazers)  
   Self-hostable workflow automation engine connecting booking webhooks (`Cal.com`) to NDA e-signatures (`Documenso`), compliance conflict checks, calendar invites, `Faster-Whisper` transcription, and invoice generation.
@@ -159,7 +159,7 @@ Contributions welcome! Open a PR to add or update entries. Keep descriptions fac
 ## 🤝 How to Contribute
 
 1. Fork this repository.
-2. Add or update an entry in the appropriate section (alphabetical or sorted by company size / GitHub stars).
+2. Add or update an entry in the appropriate section (alphabetical or sorted by company size / GitHub_Stars).
 3. Keep descriptions factual, concise, and include official links.
 4. Open a Pull Request!
 
@@ -178,4 +178,4 @@ Thank you for exploring **Awesome Expert Advisory & Support Network**! If you fo
 
 ## ⚖️ Disclaimer
 
-This list is curated for informational and research purposes only. Pricing, free tier limits, revenue/valuation estimates, and GitHub star counts are subject to change over time.
+This list is curated for informational and research purposes only. Pricing, free tier limits, revenue/valuation estimates, and GitHub Stars_Counts are subject to change over time.
