@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Intuit Expert Help Network (QuickBooks Live & TurboTax Live)](https://intuit.com)**  
-
-  On-demand network of credentialed CPAs, bookkeepers, and tax specialists embedded directly inside QuickBooks and TurboTax with live screen-sharing, document review, and guided advisory sessions.
-
-
-
-- **[GLG (Gerson Lehrman Group)](https://glginsights.com)**  
-
-  World's largest enterprise insight and expert network connecting institutional investors, strategy consultants, and corporations with 1M+ vetted industry specialists under strict compliance frameworks.
-
-
-
-- **[AlphaSights](https://alphasights.com)**  
-
-  Global information-services and expert network connecting investment and corporate decision-makers with specialized industry experts via bespoke 1:1 calls and moderated roundtables.
-
-
-
-- **[Third Bridge](https://thirdbridge.com)**  
-
-  Primary research and expert network platform offering on-demand specialist consultations alongside an extensive library of vetted expert interview transcripts.
-
-
-
-- **[Guidepoint](https://guidepoint.com)**  
-
-  Enterprise expert network delivering custom-recruited advisor consultations, teleconferences, quantitative surveys, and compliance-monitored research engagements worldwide.
-
-
-
-- **[Clarity.fm](https://clarity.fm)**  
-
-  On-demand business advice marketplace enabling founders and operators to browse verified mentors, book 1:1 phone/video calls, and pay transparently by the minute.
-
-
-
-- **[Intro (Intro.co)](https://intro.co)**  
-
-  Curated 1:1 video consultation marketplace connecting users directly with high-profile founders, executives, creators, and domain specialists for rapid advice sessions.
-
-
-
-- **[GrowthMentor](https://growthmentor.com)**  
-
-  Vetted startup and marketing mentorship platform offering unlimited and pay-per-session 1:1 video calls with experienced growth practitioners and operators.
-
-
-
-- **[Maven](https://maven.com)**  
-
-  Cohort-based live learning and expert advisory platform empowering top practitioners to host interactive workshops, lightning lessons, and executive coaching programs.
-
-
-
-- **[Upwork Enterprise](https://upwork.com)**  
-
-  Enterprise talent and specialist consulting platform uniting vetted independent experts, custom compliance/worker-classification workflows, consolidated billing, and dedicated account management.
+| Platform | Description | Starting Price | Free Tier / Trial Limits | Company Size (Revenue / Valuation) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Intuit Expert Help Network (QuickBooks Live & TurboTax Live)](https://intuit.com)** | On-demand network of credentialed CPAs, bookkeepers, and tax specialists embedded directly inside QuickBooks and TurboTax with live screen-sharing, document review, and guided advisory sessions. | QuickBooks Online from $38/mo + QuickBooks Live from ~$200/mo; TurboTax Live from ~$39/return | QuickBooks Online 30-day free trial; TurboTax Free Edition ($0 for simple returns, pay only when filing); no free trial for live expert add-ons | ~$21.45B annual revenue; ~$70B–$120B+ market cap (NASDAQ: INTU) |
+| **[Upwork Enterprise](https://upwork.com)** | Enterprise talent and specialist consulting platform uniting vetted independent experts, custom compliance/worker-classification workflows, consolidated billing, and dedicated account management. | Upwork Basic $0/mo + 5%–10% marketplace fee (Enterprise contracts quoted via sales) | Free forever Basic account (post jobs & browse talent); no free trial for Enterprise tier | ~$787M annual revenue; ~$600M–$900M market cap (NASDAQ: UPWK) |
+| **[GLG (Gerson Lehrman Group)](https://glginsights.com)** | World's largest enterprise insight and expert network connecting institutional investors, strategy consultants, and corporations with 1M+ vetted industry specialists under strict compliance frameworks. | ~$20,000–$30,000/yr minimum annual contract (~$1,000–$1,500/hr per call) | No free trial for clients; free forever to join as an expert/council member | ~$500M+ annual revenue; ~$700M–$900M private valuation |
+| **[Guidepoint](https://guidepoint.com)** | Enterprise expert network delivering custom-recruited advisor consultations, teleconferences, quantitative surveys, and compliance-monitored research engagements worldwide. | ~$4,790–$10,000/yr entry credit package (median ~$48,000/yr; ~$1,000+/hr per call) | No free trial (limited-scope pilot credit packages available via sales) | ~$450M–$900M est. annual revenue (private, unfunded) |
+| **[AlphaSights](https://alphasights.com)** | Global information-services and expert network connecting investment and corporate decision-makers with specialized industry experts via bespoke 1:1 calls and moderated roundtables. | ~$500–$1,500+/hr per call (median ~$75,000–$80,000+/yr annual contract) | No free trial (custom-recruited B2B engagements only) | ~$500M–$630M+ est. annual revenue (private, bootstrapped) |
+| **[Third Bridge](https://thirdbridge.com)** | Primary research and expert network platform offering on-demand specialist consultations alongside an extensive library of vetted expert interview transcripts. | ~$50,000/yr minimum annual retainer (~$1,000–$1,350+/hr per interview) | No self-serve free tier; targeted demo/trial available via sales for qualified institutional clients | ~$287M+ (£215M+) est. annual revenue (private, PE-backed) |
+| **[Maven](https://maven.com)** | Cohort-based live learning and expert advisory platform empowering top practitioners to host interactive workshops, lightning lessons, and executive coaching programs. | $200 minimum per paid course (students); $0/mo + 10% revenue share (instructors) | Free forever for instructors to build courses; free "Lightning Lessons" & intro sessions for students | ~$100M–$500M+ est. valuation ($30M total VC funding) |
+| **[Intro (Intro.co)](https://intro.co)** | Curated 1:1 video consultation marketplace connecting users directly with high-profile founders, executives, creators, and domain specialists for rapid advice sessions. | From ~$50–$90 per 15-min call (expert-set; 10%–30% platform commission) | Free forever to browse experts & request bookings; no free trial for paid 1:1 calls | ~$22.7M est. annual revenue ($25.7M–$27.3M VC funding) |
+| **[GrowthMentor](https://growthmentor.com)** | Vetted startup and marketing mentorship platform offering unlimited and pay-per-session 1:1 video calls with experienced growth practitioners and operators. | $99/mo (or $891/yr, ~$74.25/mo) | No free trial; 14-day full money-back guarantee from initial charge | ~$1M–$10M est. annual revenue (private, bootstrapped) |
+| **[Clarity.fm](https://clarity.fm)** | On-demand business advice marketplace enabling founders and operators to browse verified mentors, book 1:1 phone/video calls, and pay transparently by the minute. | From $1/min ($60/hr) per call (expert-set; 15% platform fee) | Free forever to browse & request calls; no free trial (satisfaction guarantee refund on unsatisfactory calls) | Acquired by Startups.com (private portfolio; 15% take rate on GMV) |
 
 
 
